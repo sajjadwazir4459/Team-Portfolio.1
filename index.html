@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Team</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
+</head>
+
+<body class="font-inter">
+
+
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+
+    <div class="grid-bg"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    
+    <div id="particles"></div>
+
+    
+    <nav class="nav-glass fixed top-0 left-0 right-0 z-50 px-6 py-4" id="navbar">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="glow-dot"></div>
+                <span class="text-sm font-semibold tracking-tight text-stone-100">OUR TEAM</span>
+            </div>
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#hero"
+                    class="text-xs font-medium uppercase tracking-widest text-stone-400 hover:text-stone-200 transition-all duration-300">Home</a>
+                <a href="#members"
+                    class="text-xs font-medium uppercase tracking-widest text-stone-400 hover:text-stone-200 transition-all duration-300">Members</a>
+                <a href="#featured"
+                    class="text-xs font-medium uppercase tracking-widest text-stone-400 hover:text-stone-200 transition-all duration-300">Featured</a>
+                <a href="#about"
+                    class="text-xs font-medium uppercase tracking-widest text-stone-400 hover:text-stone-200 transition-all duration-300">About</a>
+            </div>
+            <button
+                class="px-5 py-2 rounded-full text-xs font-medium bg-gradient-to-r from-amber-500 to-amber-600 text-black hover:from-amber-400 hover:to-amber-500 transition-all duration-300 hover:shadow-lg hover:shadow-amber-500/20">
+                Contact Us
+            </button>
+        </div>
+    </nav>
+
+
+    <section id="hero" class="min-h-screen flex items-center justify-center px-6 relative">
+        <div class="text-center max-w-4xl mx-auto">
+            <div
+                class="hero-sub inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/5 bg-white/[0.03] backdrop-blur-sm mb-8">
+                <div class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></div>
+                <span class="text-xs font-medium text-stone-400 uppercase tracking-widest">Available for Projects</span>
+            </div>
+
+            <h1 class="hero-title text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight leading-none mb-6"
+                style="perspective: 1000px;">
+                <span class="text-stone-100">Meet </span>
+                <span class="text-gradient-amber">The </span>
+                <span class="text-stone-100">Team</span>
+            </h1>
+
+            <div class="flex justify-center mb-8">
+                <div class="hero-line"></div>
+            </div>
+
+            <p class="hero-sub text-stone-400 text-lg font-light leading-relaxed max-w-2xl mx-auto mb-12">
+                Six passionate individuals united by a common vision — crafting exceptional digital experiences and
+                pushing the boundaries of what's possible.
+            </p>
+
+            <div class="hero-sub flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#members"
+                    class="group px-8 py-3.5 rounded-full text-sm font-medium bg-gradient-to-r from-amber-500 to-amber-600 text-black hover:from-amber-400 hover:to-amber-500 transition-all duration-500 hover:shadow-xl hover:shadow-amber-500/20 flex items-center gap-2">
+                    Explore Team
+                    <span class="iconify group-hover:translate-x-1 transition-transform duration-300"
+                        data-icon="mdi:arrow-down" data-width="18"></span>
+                </a>
+                <a href="#about"
+                    class="px-8 py-3.5 rounded-full text-sm font-medium border border-white/10 text-stone-300 hover:border-white/20 hover:text-white hover:bg-white/[0.03] transition-all duration-500">
+                    Learn More
+                </a>
+            </div>
+        </div>
+
+        
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 hero-sub">
+            <div class="w-6 h-10 rounded-full border-2 border-white/10 flex items-start justify-center p-1.5">
+                <div class="w-1 h-2.5 bg-amber-500 rounded-full animate-bounce"></div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="py-8 border-y border-white/[0.03] overflow-hidden">
+        <div class="marquee-track">
+            <span class="text-2xl font-bold text-white/[0.03] uppercase tracking-widest whitespace-nowrap">Nasir Karim •
+                Sajjad Khan • Loqman Wazir • Jawad Baloch • Noshad Khan • Rasheed Khan • Innovation • Creativity • Passion • Excellence •</span>
+            <span class="text-2xl font-bold text-white/[0.03] uppercase tracking-widest whitespace-nowrap">Nasir Karim •
+                Sajjad Khan • Loqman Wazir • Jawad Baloch • Noshad Khan • Rasheed Khan • Innovation • Creativity • Passion • Excellence •</span>
+        </div>
+    </section>
+
+    
+    <section id="members" class="py-32 px-6">
+        <div class="max-w-7xl mx-auto">
+            
+            <div class="text-center mb-20">
+                <div
+                    class="reveal inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/5 bg-white/[0.03] backdrop-blur-sm mb-6">
+                    <span class="text-[10px] font-semibold uppercase tracking-[0.2em] text-amber-500">The Squad</span>
+                </div>
+                <h2 class="reveal text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-stone-100 mb-6">
+                    Our <span class="text-gradient-amber">Members</span>
+                </h2>
+                <p class="reveal text-stone-400 text-lg font-light max-w-xl mx-auto leading-relaxed">
+                    Each member brings a unique set of skills and perspectives that make our team unstoppable.
+                </p>
+            </div>
+
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 stagger-children">
+
+                
+                <div class="member-card reveal" style="--fill: 92%;">
+                    <div class="card-img-wrapper">
+                        <img src="./nasir baloch.jpeg" alt="Nasir Karim" loading="lazy">
+                        <div class="card-img-overlay"></div>
+                        <div class="card-number">01</div>
+                        <div class="card-socials">
+                            <a href="https://github.com/Nasirkarim-9"><span class="iconify" data-icon="mdi:github" data-width="16"></span></a>
+                            <a href=""><span class="iconify" data-icon="mdi:linkedin" data-width="16"></span></a>
+                            <a href="https://x.com/"><span class="iconify" data-icon="mdi:twitter" data-width="16"></span></a>
+                        </div>
+                        <div class="card-content">
+                            <div class="card-role">Team Lead</div>
+                            <h3 class="card-name">Nasir Karim</h3>
+                            <p class="card-desc">Visionary leader with expertise in strategic planning and project
+                                management. Drives the team forward with clarity and purpose.</p>
+                            <div class="stat-bar">
+                                <div class="stat-fill"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="member-card reveal" style="--fill: 88%;">
+                    <div class="card-img-wrapper">
+                        <img src="./my name sajjad khan.jpeg" alt="Sajjad Khan"
+                            loading="lazy">
+                        <div class="card-img-overlay"></div>
+                        <div class="card-number">02</div>
+                        <div class="card-socials">
+                            <a href="https://github.com/sajjadwazir4459"><span class="iconify" data-icon="mdi:github" data-width="16"></span></a>
+                            <a href="https://www.linkedin.com/feed/"><span class="iconify" data-icon="mdi:linkedin" data-width="16"></span></a>
+                            <a href="https://x.com/"><span class="iconify" data-icon="mdi:twitter" data-width="16"></span></a>
+                        </div>
+                        <div class="card-content">
+                            <div class="card-role">Developer</div>
+                            <h3 class="card-name">Sajjad Khan</h3>
+                            <p class="card-desc">Full-stack developer crafting clean, efficient code. Transforms complex
+                                ideas into elegant, functional solutions.</p>
+                            <div class="stat-bar">
+                                <div class="stat-fill"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="member-card reveal" style="--fill: 95%;">
+                    <div class="card-img-wrapper">
+                        <img src="./loqman wazir.jpg" alt="Loqman Wazir"
+                            loading="lazy">
+                        <div class="card-img-overlay"></div>
+                        <div class="card-number">03</div>
+                        <div class="card-socials">
+                            <a href="https://github.com/luqmanwazir69"><span class="iconify" data-icon="mdi:github" data-width="16"></span></a>
+                            <a href=""><span class="iconify" data-icon="mdi:linkedin" data-width="16"></span></a>
+                            <a href="https://x.com/"><span class="iconify" data-icon="mdi:twitter" data-width="16"></span></a>
+                        </div>
+                        <div class="card-content">
+                            <div class="card-role">Designer</div>
+                            <h3 class="card-name">Loqman Wazir</h3>
+                            <p class="card-desc">Creative designer with an eye for detail. Shapes visual identities and
+                                user experiences that leave lasting impressions.</p>
+                            <div class="stat-bar">
+                                <div class="stat-fill"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="member-card reveal" style="--fill: 85%;">
+                    <div class="card-img-wrapper">
+                        <img src="./jawad baloch.png" alt="Jawad Baloch"
+                            loading="lazy">
+                        <div class="card-img-overlay"></div>
+                        <div class="card-number">04</div>
+                        <div class="card-socials">
+                            <a href="https://github.com/jawadakbar65"><span class="iconify" data-icon="mdi:github" data-width="16"></span></a>
+                            <a href="#"><span class="iconify" data-icon="mdi:linkedin" data-width="16"></span></a>
+                            <a href="https://x.com/"><span class="iconify" data-icon="mdi:twitter" data-width="16"></span></a>
+                        </div>
+                        <div class="card-content">
+                            <div class="card-role">Strategist</div>
+                            <h3 class="card-name">Jawad Baloch</h3>
+                            <p class="card-desc">Analytical thinker and growth strategist. Identifies opportunities and
+                                builds data-driven roadmaps for success.</p>
+                            <div class="stat-bar">
+                                <div class="stat-fill"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+               
+                <div class="member-card reveal" style="--fill: 90%;">
+                    <div class="card-img-wrapper">
+                        <img src="./801f32c7-53ad-4877-8756-a6498c070ccd.jpg" alt="Noshad Khan"
+                            loading="lazy">
+                        <div class="card-img-overlay"></div>
+                        <div class="card-number">05</div>
+                        <div class="card-socials">
+                            <a href="https://github.com/noshad-khan089"><span class="iconify" data-icon="mdi:github" data-width="16"></span></a>
+                            <a href="#"><span class="iconify" data-icon="mdi:linkedin" data-width="16"></span></a>
+                            <a href="#"><span class="iconify" data-icon="mdi:twitter" data-width="16"></span></a>
+                        </div>
+                        <div class="card-content">
+                            <div class="card-role">Backend Engineer</div>
+                            <h3 class="card-name">Noshad Khan</h3>
+                            <p class="card-desc">Backend specialist building robust APIs and scalable server architectures. Ensures every system runs flawlessly under pressure.</p>
+                            <div class="stat-bar">
+                                <div class="stat-fill"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6: Rasheed Khan -->
+                <div class="member-card reveal" style="--fill: 87%;">
+                    <div class="card-img-wrapper">
+                        <img src="./5f9fcb17-1119-4fac-809a-24e86df9c5e6.jpg" alt="Rasheed Khan"
+                            loading="lazy">
+                        <div class="card-img-overlay"></div>
+                        <div class="card-number">06</div>
+                        <div class="card-socials">
+                            <a href="https://github.com/RashidKhan-dev"><span class="iconify" data-icon="mdi:github" data-width="16"></span></a>
+                            <a href="#"><span class="iconify" data-icon="mdi:linkedin" data-width="16"></span></a>
+                            <a href="#"><span class="iconify" data-icon="mdi:twitter" data-width="16"></span></a>
+                        </div>
+                        <div class="card-content">
+                            <div class="card-role">QA Engineer</div>
+                            <h3 class="card-name">Rasheed Khan</h3>
+                            <p class="card-desc">Quality assurance expert with a sharp eye for bugs. Guarantees every product meets the highest standards before launch.</p>
+                            <div class="stat-bar">
+                                <div class="stat-fill"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <section id="featured" class="py-32 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="featured-card shimmer p-8 md:p-16">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <div
+                            class="reveal-left inline-flex items-center gap-2 px-4 py-2 rounded-full border border-amber-500/20 bg-amber-500/5 mb-8 float-badge">
+                            <span class="iconify text-amber-500" data-icon="mdi:star-four-points"
+                                data-width="14"></span>
+                            <span class="text-[10px] font-semibold uppercase tracking-[0.2em] text-amber-400">Team
+                                Spotlight</span>
+                        </div>
+                        <h2
+                            class="reveal-left text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight text-stone-100 mb-6 leading-tight">
+                            Stronger <span class="text-gradient-amber">Together</span>
+                        </h2>
+                        <p class="reveal-left text-stone-400 font-light leading-relaxed mb-8">
+                            When Nasir's leadership meets Sajjad's code, Loqman's designs, Jawad's strategy, Noshad's backend, and Rasheed's precision — magic
+                            happens. We don't just complete projects; we redefine what a team can achieve.
+                        </p>
+                        <div class="reveal-left grid grid-cols-2 gap-6 mb-8">
+                            <div>
+                                <div class="text-3xl font-bold text-stone-100" id="counter1">0</div>
+                                <div class="text-xs text-stone-500 uppercase tracking-widest mt-1">Projects Done</div>
+                            </div>
+                            <div>
+                                <div class="text-3xl font-bold text-stone-100" id="counter2">0</div>
+                                <div class="text-xs text-stone-500 uppercase tracking-widest mt-1">Happy Clients</div>
+                            </div>
+                            <div>
+                                <div class="text-3xl font-bold text-stone-100" id="counter3">0</div>
+                                <div class="text-xs text-stone-500 uppercase tracking-widest mt-1">Months Experience
+                                </div>
+                            </div>
+                            <div>
+                                <div class="text-3xl font-bold text-stone-100" id="counter4">0</div>
+                                <div class="text-xs text-stone-500 uppercase tracking-widest mt-1">Awards Won</div>
+                            </div>
+                        </div>
+                        <div class="reveal-left flex flex-wrap gap-3">
+                            <span
+                                class="px-4 py-1.5 rounded-full text-xs font-medium border border-white/5 bg-white/[0.03] text-stone-400">Leadership</span>
+                            <span
+                                class="px-4 py-1.5 rounded-full text-xs font-medium border border-white/5 bg-white/[0.03] text-stone-400">Development</span>
+                            <span
+                                class="px-4 py-1.5 rounded-full text-xs font-medium border border-white/5 bg-white/[0.03] text-stone-400">Design</span>
+                            <span
+                                class="px-4 py-1.5 rounded-full text-xs font-medium border border-white/5 bg-white/[0.03] text-stone-400">Strategy</span>
+                            <span
+                                class="px-4 py-1.5 rounded-full text-xs font-medium border border-white/5 bg-white/[0.03] text-stone-400">Backend</span>
+                            <span
+                                class="px-4 py-1.5 rounded-full text-xs font-medium border border-white/5 bg-white/[0.03] text-stone-400">QA Testing</span>
+                            <span
+                                class="px-4 py-1.5 rounded-full text-xs font-medium border border-amber-500/20 bg-amber-500/5 text-amber-400">Innovation</span>
+                        </div>
+                    </div>
+                    <div class="reveal-right relative">
+                        <div class="grid grid-cols-3 gap-3">
+                            <div class="space-y-3">
+                                <div class="rounded-2xl overflow-hidden border border-white/5 aspect-[3/4]">
+                                    <img src="./nasir baloch.jpeg" alt="Nasir Karim"
+                                        class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                                </div>
+                                <div class="rounded-2xl overflow-hidden border border-white/5 aspect-square">
+                                    <img src="./801f32c7-53ad-4877-8756-a6498c070ccd.jpg" alt="Noshad Khan"
+                                        class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                                </div>
+                            </div>
+                            <div class="space-y-3 pt-6">
+                                <div class="rounded-2xl overflow-hidden border border-white/5 aspect-square">
+                                    <img src="./my name sajjad khan.jpeg" alt="Sajjad Khan"
+                                        class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                                </div>
+                                <div class="rounded-2xl overflow-hidden border border-white/5 aspect-[3/4]">
+                                    <img src="./loqman wazir.jpg" alt="Loqman Wazir"
+                                        class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                                </div>
+                            </div>
+                            <div class="space-y-3">
+                                <div class="rounded-2xl overflow-hidden border border-white/5 aspect-[3/4]">
+                                    <img src="./jawad baloch.png" alt="Jawad Baloch"
+                                        class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                                </div>
+                                <div class="rounded-2xl overflow-hidden border border-white/5 aspect-square">
+                                    <img src="./5f9fcb17-1119-4fac-809a-24e86df9c5e6.jpg" alt="Rasheed Khan"
+                                        class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="absolute -top-4 -right-4 w-20 h-20 rounded-full border border-amber-500/10 flex items-center justify-center float-badge"
+                            style="animation-delay: -1s;">
+                            <span class="iconify text-amber-500/30" data-icon="mdi:account-group"
+                                data-width="32"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="about" class="py-32 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-20">
+                <div
+                    class="reveal inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/5 bg-white/[0.03] backdrop-blur-sm mb-6">
+                    <span class="text-[10px] font-semibold uppercase tracking-[0.2em] text-amber-500">Deep Dive</span>
+                </div>
+                <h2 class="reveal text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-stone-100 mb-6">
+                    Know Us <span class="text-gradient-amber">Better</span>
+                </h2>
+            </div>
+
+            
+            <div class="reveal flex flex-col lg:flex-row items-center gap-8 lg:gap-16 mb-24">
+                <div class="lg:w-1/3 flex-shrink-0">
+                    <div class="relative w-48 h-48 mx-auto">
+                        <div
+                            class="absolute inset-0 rounded-full bg-gradient-to-br from-amber-500/20 to-red-500/10 blur-2xl">
+                        </div>
+                        <img src="./nasir baloch.jpeg" alt="Nasir Karim"
+                            class="relative w-full h-full rounded-full object-cover border-2 border-white/10">
+                    </div>
+                </div>
+                <div class="lg:w-2/3 text-center lg:text-left">
+                    <h3 class="text-2xl md:text-3xl font-semibold tracking-tight text-stone-100 mb-2">Nasir Karim</h3>
+                    <p class="text-amber-500 text-sm font-medium uppercase tracking-widest mb-4">Team Lead & Visionary
+                    </p>
+                    <p class="text-stone-400 font-light leading-relaxed mb-6">
+                        Nasir is the backbone of the team. With a natural ability to see the big picture, he coordinates
+                        every project with precision and ensures everyone is aligned with the mission. His calm demeanor
+                        under pressure and exceptional communication skills make him the leader everyone trusts.
+                    </p>
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-2">
+                        <span
+                            class="px-3 py-1 rounded-lg text-xs bg-white/[0.03] border border-white/5 text-stone-500">Leadership</span>
+                        <span
+                            class="px-3 py-1 rounded-lg text-xs bg-white/[0.03] border border-white/5 text-stone-500">Management</span>
+                        <span
+                            class="px-3 py-1 rounded-lg text-xs bg-white/[0.03] border border-white/5 text-stone-500">Communication</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Person 2 -->
+            <div class="reveal flex flex-col lg:flex-row-reverse items-center gap-8 lg:gap-16 mb-24">
+                <div class="lg:w-1/3 flex-shrink-0">
+                    <div class="relative w-48 h-48 mx-auto">
+                        <div
+                            class="absolute inset-0 rounded-full bg-gradient-to-br from-amber-500/20 to-red-500/10 blur-2xl">
+                        </div>
+                        <img src="./my name sajjad khan.jpeg" alt="Sajjad Khan"
+                            class="relative w-full h-full rounded-full object-cover border-2 border-white/10">
+                    </div>
+                </div>
+                <div class="lg:w-2/3 text-center lg:text-left">
+                    <h3 class="text-2xl md:text-3xl font-semibold tracking-tight text-stone-100 mb-2">Sajjad Khan</h3>
+                    <p class="text-amber-500 text-sm font-medium uppercase tracking-widest mb-4">Full-Stack Developer
+                    </p>
+                    <p class="text-stone-400 font-light leading-relaxed mb-6">
+                        Sajjad turns ideas into reality through code. Whether it's building robust backends or crafting
+                        responsive frontends, he does it all with elegance. His passion for clean architecture and
+                        performance optimization sets the standard for quality in every project we deliver.
+                    </p>
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-2">
+                        <span
+                            class="px-3 py-1 rounded-lg text-xs bg-white/[0.03] border border-white/5 text-stone-500">React</span>
+                        <span
+                            class="px-3 py-1 rounded-lg text-xs bg-white/[0.03] border border-white/5 text-stone-500">Node.js</span>
+                        <span
+                            class="px-3 py-1 rounded-lg text-xs bg-white/[0.03] border border-white/5 text-stone-500">Python</span>
+                        <span
+                            class="px-3 py-1 rounded-lg text-xs bg-white/[0.03] border border-white/5 text-stone-500">DevOps</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Person 3 -->
+            <div class="reveal flex flex-col lg:flex-row items-center gap-8 lg:gap-16 mb-24">
+                <div class="lg:w-1/3 flex-shrink-0">
+                    <div class="relative w-48 h-48 mx-auto">
+                        <div
+                            class="absolute inset-0 rounded-full bg-gradient-to-br from-amber-500/20 to-red-500/10 blur-2xl">
+                        </div>
+                        <img src="./loqman wazir.jpg" alt="Loqman Wazir"
+                            class="relative w-full h-full rounded-full object-cover border-2 border-white/10">
+                    </div>
+                </div>
+                <div class="lg:w-2/3 text-center lg:text-left">
+                    <h3 class="text-2xl md:text-3xl font-semibold tracking-tight text-stone-100 mb-2">Loqman Wazir</h3>
+                    <p class="text-amber-500 text-sm font-medium uppercase tracking-widest mb-4">UI/UX Designer</p>
+                    <p class="text-stone-400 font-light leading-relaxed mb-6">
+                        Loqman has an extraordinary ability to translate complex concepts into intuitive, beautiful
+                        designs. Every pixel he places tells a story. His understanding of user psychology combined with
+                        his artistic talent creates experiences that users genuinely love.
+                    </p>
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-2">
+                        <span
+                            class="px-3 py-1 rounded-lg text-xs bg-white/[0.03] border border-white/5 text-stone-500">Figma</span>
+                        <span
+                            class="px-3 py-1 rounded-lg text-xs bg-white/[0.03] border border-white/5 text-stone-500">Branding</span>
+                        <span
+                            class="px-3 py-1 rounded-lg text-xs bg-white/[0.03] border border-white/5 text-stone-500">Motion
+                            Design</span>
+                        <span
+                            class="px-3 py-1 rounded-lg text-xs bg-white/[0.03] border border-white/5 text-stone-500">Typography</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Person 4 -->
+            <div class="reveal flex flex-col lg:flex-row-reverse items-center gap-8 lg:gap-16 mb-24">
+                <div class="lg:w-1/3 flex-shrink-0">
+                    <div class="relative w-48 h-48 mx-auto">
+                        <div
+                            class="absolute inset-0 rounded-full bg-gradient-to-br from-amber-500/20 to-red-500/10 blur-2xl">
+                        </div>
+                        <img src="./jawad baloch.png" alt="Jawad Baloch"
+                            class="relative w-full h-full rounded-full object-cover border-2 border-white/10">
+                    </div>
+                </div>
+                <div class="lg:w-2/3 text-center lg:text-left">
+                    <h3 class="text-2xl md:text-3xl font-semibold tracking-tight text-stone-100 mb-2">Jawad Baloch</h3>
+                    <p class="text-amber-500 text-sm font-medium uppercase tracking-widest mb-4">Growth Strategist</p>
+                    <p class="text-stone-400 font-light leading-relaxed mb-6">
+                        Jawad brings the analytical edge to the team. He dives deep into data, identifies growth
+                        opportunities, and builds strategic roadmaps that guide our decisions. His ability to connect
+                        market insights with actionable plans has been instrumental in our success.
+                    </p>
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-2">
+                        <span
+                            class="px-3 py-1 rounded-lg text-xs bg-white/[0.03] border border-white/5 text-stone-500">Analytics</span>
+                        <span
+                            class="px-3 py-1 rounded-lg text-xs bg-white/[0.03] border border-white/5 text-stone-500">SEO</span>
+                        <span
+                            class="px-3 py-1 rounded-lg text-xs bg-white/[0.03] border border-white/5 text-stone-500">Market
+                            Research</span>
+                        <span
+                            class="px-3 py-1 rounded-lg text-xs bg-white/[0.03] border border-white/5 text-stone-500">Growth
+                            Hacking</span>
+                    </div>
+                </div>
+            </div>
+
+           
+            <div class="reveal flex flex-col lg:flex-row items-center gap-8 lg:gap-16 mb-24">
+                <div class="lg:w-1/3 flex-shrink-0">
+                    <div class="relative w-48 h-48 mx-auto">
+                        <div
+                            class="absolute inset-0 rounded-full bg-gradient-to-br from-amber-500/20 to-red-500/10 blur-2xl">
+                        </div>
+                        <img src="./801f32c7-53ad-4877-8756-a6498c070ccd.jpg" alt="Noshad Khan"
+                            class="relative w-full h-full rounded-full object-cover border-2 border-white/10">
+                    </div>
+                </div>
+                <div class="lg:w-2/3 text-center lg:text-left">
+                    <h3 class="text-2xl md:text-3xl font-semibold tracking-tight text-stone-100 mb-2">Noshad Khan</h3>
+                    <p class="text-amber-500 text-sm font-medium uppercase tracking-widest mb-4">Backend Engineer</p>
+                    <p class="text-stone-400 font-light leading-relaxed mb-6">
+                        Noshad is the silent force powering our applications from behind the scenes. He architects scalable server systems, designs efficient database schemas, and builds APIs that never break. His obsession with performance and security keeps our infrastructure rock solid.
+                    </p>
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-2">
+                        <span
+                            class="px-3 py-1 rounded-lg text-xs bg-white/[0.03] border border-white/5 text-stone-500">Node.js</span>
+                        <span
+                            class="px-3 py-1 rounded-lg text-xs bg-white/[0.03] border border-white/5 text-stone-500">MongoDB</span>
+                        <span
+                            class="px-3 py-1 rounded-lg text-xs bg-white/[0.03] border border-white/5 text-stone-500">PostgreSQL</span>
+                        <span
+                            class="px-3 py-1 rounded-lg text-xs bg-white/[0.03] border border-white/5 text-stone-500">REST APIs</span>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="reveal flex flex-col lg:flex-row-reverse items-center gap-8 lg:gap-16">
+                <div class="lg:w-1/3 flex-shrink-0">
+                    <div class="relative w-48 h-48 mx-auto">
+                        <div
+                            class="absolute inset-0 rounded-full bg-gradient-to-br from-amber-500/20 to-red-500/10 blur-2xl">
+                        </div>
+                        <img src="./5f9fcb17-1119-4fac-809a-24e86df9c5e6.jpg" alt="Rasheed Khan"
+                            class="relative w-full h-full rounded-full object-cover border-2 border-white/10">
+                    </div>
+                </div>
+                <div class="lg:w-2/3 text-center lg:text-left">
+                    <h3 class="text-2xl md:text-3xl font-semibold tracking-tight text-stone-100 mb-2">Rasheed Khan</h3>
+                    <p class="text-amber-500 text-sm font-medium uppercase tracking-widest mb-4">QA Engineer</p>
+                    <p class="text-stone-400 font-light leading-relaxed mb-6">
+                        Rasheed is our last line of defense. With a meticulous approach to testing, he catches what everyone else misses. From automated test suites to manual edge-case hunting, he ensures every product ships with zero compromises on quality.
+                    </p>
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-2">
+                        <span
+                            class="px-3 py-1 rounded-lg text-xs bg-white/[0.03] border border-white/5 text-stone-500">Selenium</span>
+                        <span
+                            class="px-3 py-1 rounded-lg text-xs bg-white/[0.03] border border-white/5 text-stone-500">Cypress</span>
+                        <span
+                            class="px-3 py-1 rounded-lg text-xs bg-white/[0.03] border border-white/5 text-stone-500">Jest</span>
+                        <span
+                            class="px-3 py-1 rounded-lg text-xs bg-white/[0.03] border border-white/5 text-stone-500">Bug Tracking</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+    <section class="py-32 px-6">
+        <div class="max-w-4xl mx-auto text-center reveal-scale">
+            <div class="relative rounded-3xl overflow-hidden p-12 md:p-20"
+                style="background: rgba(23, 23, 23, 0.5); backdrop-filter: blur(20px); border: 1px solid rgba(255,255,255,0.05);">
+                <div
+                    class="absolute inset-0 bg-gradient-to-br from-amber-500/5 via-transparent to-red-500/5 pointer-events-none">
+                </div>
+                <div
+                    class="absolute -top-20 -right-20 w-60 h-60 rounded-full bg-amber-500/10 blur-3xl pointer-events-none">
+                </div>
+                <div
+                    class="absolute -bottom-20 -left-20 w-60 h-60 rounded-full bg-red-500/10 blur-3xl pointer-events-none">
+                </div>
+                <div class="relative">
+                    <h2 class="text-3xl md:text-5xl font-bold tracking-tight text-stone-100 mb-6">
+                        Let's Build <span class="text-gradient-amber">Something</span> Great
+                    </h2>
+                    <p class="text-stone-400 font-light leading-relaxed mb-10 max-w-lg mx-auto">
+                        Ready to collaborate with our team? We're just one message away from turning your vision into
+                        reality.
+                    </p>
+                    <a href="#"
+                        class="group inline-flex items-center gap-3 px-10 py-4 rounded-full text-sm font-semibold bg-gradient-to-r from-amber-500 to-amber-600 text-black hover:from-amber-400 hover:to-amber-500 transition-all duration-500 hover:shadow-2xl hover:shadow-amber-500/20">
+                        Get In Touch
+                        <span class="iconify group-hover:translate-x-1 transition-transform duration-300"
+                            data-icon="mdi:arrow-right" data-width="20"></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/[0.03] py-16 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="md:col-span-2">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="glow-dot"></div>
+                        <span class="text-sm font-semibold tracking-tight text-stone-100">OUR TEAM</span>
+                    </div>
+                    <p class="text-stone-500 font-light leading-relaxed max-w-sm">
+                        Six passionate individuals creating digital experiences that matter. Together, we're
+                        unstoppable.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-xs font-semibold uppercase tracking-widest text-stone-400 mb-4">Members</h4>
+                    <ul class="space-y-2">
+                        <li><a href="./nasir baloch.jpeg" class="text-sm text-stone-500 hover:text-stone-200 transition-colors">Nasir
+                                Karim</a></li>
+                        <li><a href="./my name sajjad khan.jpeg" class="text-sm text-stone-500 hover:text-stone-200 transition-colors">Sajjad
+                                Khan</a></li>
+                        <li><a href="./loqman wazir.jpg" class="text-sm text-stone-500 hover:text-stone-200 transition-colors">Loqman
+                                Wazir</a></li>
+                        <li><a href="./jawad baloch.png" class="text-sm text-stone-500 hover:text-stone-200 transition-colors">Jawad
+                                Baloch</a></li>
+                        <li><a href="./801f32c7-53ad-4877-8756-a6498c070ccd.jpg" class="text-sm text-stone-500 hover:text-stone-200 transition-colors">Noshad
+                                Khan</a></li>
+                        <li><a href="./5f9fcb17-1119-4fac-809a-24e86df9c5e6.jpg" class="text-sm text-stone-500 hover:text-stone-200 transition-colors">Rasheed
+                                Khan</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-xs font-semibold uppercase tracking-widest text-stone-400 mb-4">Connect</h4>
+                    <div class="flex gap-3">
+                        <a href="https://github.com/sajjadwazir4459"
+                            class="w-10 h-10 rounded-full border border-white/5 bg-white/[0.03] flex items-center justify-center text-stone-500 hover:text-amber-500 hover:border-amber-500/20 transition-all duration-300">
+                            <span class="iconify" data-icon="mdi:github" data-width="18"></span>
+                        </a>
+                        <a href="https://www.linkedin.com/feed/"
+                            class="w-10 h-10 rounded-full border border-white/5 bg-white/[0.03] flex items-center justify-center text-stone-500 hover:text-amber-500 hover:border-amber-500/20 transition-all duration-300">
+                            <span class="iconify" data-icon="mdi:linkedin" data-width="18"></span>
+                        </a>
+                        <a href="https://x.com/"
+                            class="w-10 h-10 rounded-full border border-white/5 bg-white/[0.03] flex items-center justify-center text-stone-500 hover:text-amber-500 hover:border-amber-500/20 transition-all duration-300">
+                            <span class="iconify" data-icon="mdi:twitter" data-width="18"></span>
+                        </a>
+                        <a href="https://www.instagram.com/yourprofile"
+                            class="w-10 h-10 rounded-full border border-white/5 bg-white/[0.03] flex items-center justify-center text-stone-500 hover:text-amber-500 hover:border-amber-500/20 transition-all duration-300">
+                            <span class="iconify" data-icon="mdi:instagram" data-width="18"></span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-white/[0.03] pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+                <p class="text-xs text-stone-600">© 2025 Team. All rights reserved.</p>
+                <p class="text-xs text-stone-600">Crafted with <span class="text-amber-500">♥</span> by the team</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./main.js"></script>
+
+
+</body>
+
+</html>
